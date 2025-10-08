@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sistema de Gerenciamento de Alunos</title>
+  </head>
+
+  <body>
+
+  <h1>Sistema de Gerenciamento de Alunos</h1>
+
+
+  <form id="form-busca">
+    <h2>Buscar Aluno por Nome</h2>
+    <input type="text" id="nomeBusca" placeholder="Digite o nome do aluno">
+    <button type="submit">Buscar</button>
+  </form>
+
+
+  <form id="form-turma">
+    <h2>Filtrar por Turma</h2>
+    <select id="turmaSelect">
+      <option value="">Selecione uma turma</option>
+      <option value="1A">1A</option>
+      <option value="1B">1B</option>
+      <option value="2A">2A</option>
+      <option value="2B">2B</option>
+    </select>
+    <button type="submit">Filtrar</button>
+  </form>
+
+ 
+  <form id="form-cadastro">
+    <h2>Cadastrar Novo Aluno</h2>
+    <input type="text" id="nomeAluno" placeholder="Nome do Aluno" required>
+    <input type="text" id="turmaAluno" placeholder="Turma" required>
+    <input type="text" id="matriculaAluno" placeholder="Matrícula" required>
+    <button type="submit">Cadastrar</button>
+  </form>
+
+
+  <button id="btnListar">Listar Todos os Alunos</button>
+
+  <table id="tabelaAlunos">
+    <thead>
+      <tr>
+        <th>Nome</th>
+        <th>Turma</th>
+        <th>Matrícula</th>
+        <th>Ações</th>
+      </tr>
+    </thead>
+    <tbody></tbody>
+  </table>
+
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js"></script>
+  </body>
+  </html>
